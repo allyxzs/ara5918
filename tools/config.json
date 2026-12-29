@@ -1,0 +1,33 @@
+{
+ "n": 5918,
+ "name": "Field Pests & Diseases Guide",
+ "function": "Educational guide to identifying common pests",
+ "palette": "#2a9d8f",
+ "layout": "field",
+ "port": 59180,
+ "defaults": [
+  18.0,
+  4.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  13.5,
+  1.5,
+  13.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (pest monitoring tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 100 q-34-8-38-44 q30-6 44 16 q10-24 34-28 q4 40-26 52\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"62\" r=\"5\" fill=\"#2a9d8f\"/><circle cx=\"76\" cy=\"48\" r=\"4\" fill=\"#2a9d8f\"/><circle cx=\"66\" cy=\"78\" r=\"4\" fill=\"#2a9d8f\"/></svg>"
+}
